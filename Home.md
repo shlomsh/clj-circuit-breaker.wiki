@@ -1,0 +1,1 @@
+[![Clojars Project](http://clojars.org/clj-circuit-breaker/latest-version.svg)](http://clojars.org/clj-circuit-breaker)
